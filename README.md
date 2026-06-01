@@ -1,6 +1,3 @@
-# wazuh-soc-lab
-Built and documented a production-grade SOC using Wazuh SIEM/XDR — implemented FIM, VirusTotal threat intelligence pipeline, and automated firewall active response via iptables
-
 # Wazuh SOC Lab — Open-Source SIEM, XDR & Automated Incident Response
 
 ![Wazuh](https://img.shields.io/badge/Wazuh-4.x-blue?style=flat-square) ![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-lightgrey?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-T1110.001-red?style=flat-square)
